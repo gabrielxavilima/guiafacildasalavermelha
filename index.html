@@ -10,7 +10,7 @@
 <link rel="preload" as="image" href="img/mockup.webp">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--y:#ffdc00;--y-d:#c9a800;--dark:#111;--ink:#1a1a1a;--txt:#444;--muted:#777;--cream:#f9f9f6;--line:#ececec;--red:#d62839;--teal:#11545e;--green:#16a34a}
+:root{--y:#059669;--y-d:#047857;--mint:#6ee7b7;--dark:#12303f;--ink:#0f2a38;--txt:#3d5361;--muted:#5f7380;--cream:#f3faf8;--line:#e1ebe8;--red:#d62839;--teal:#11545e;--green:#059669}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:#fff;line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
@@ -22,24 +22,24 @@ section{padding:56px 0}
 .dark{background:var(--dark);color:#cfcfcf}
 .dark h2,.dark h3{color:#fff}
 .eyebrow{display:block;text-align:center;font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
-.dark .eyebrow{color:var(--y)}
+.dark .eyebrow{color:var(--mint)}
 h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-bottom:12px}
 .lead{text-align:center;color:var(--muted);margin-bottom:28px}
 .dark .lead{color:#a8a8a8}
-.mark{background:var(--y);color:var(--ink);padding:0 6px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.btn{display:block;width:100%;text-align:center;background:var(--y);color:var(--ink);text-decoration:none;font-family:Poppins,sans-serif;font-weight:900;font-size:17px;padding:16px 26px;border-radius:999px;box-shadow:0 4px 0 var(--y-d),0 6px 20px rgba(255,220,0,.35);transition:transform .1s}
+.mark{background:#fde8ea;color:var(--red);padding:0 4px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.btn{display:block;width:100%;text-align:center;background:var(--y);color:#fff;text-decoration:none;font-family:Poppins,sans-serif;font-weight:900;font-size:17px;padding:16px 26px;border-radius:999px;box-shadow:0 4px 0 var(--y-d),0 6px 20px rgba(5,150,105,.35);transition:transform .1s}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--y-d)}
 .safe{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
 .dark .safe{color:#9a9a9a}
 .ic{flex:none}
 
 /* topbar */
-.topbar{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 12px}
-.topbar b{color:var(--y)}
+.topbar{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 12px}
+.topbar b{color:#fff;text-decoration:underline;text-underline-offset:3px}
 
 /* 1. hero */
-.hero{padding:12px 0 34px;text-align:center}
-.pill{display:inline-flex;align-items:center;gap:6px;background:#fff7cc;color:#5c4b00;border:1px solid #f3e08a;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:8px}
+.hero{padding:12px 0 34px;text-align:center;background:var(--cream)}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#e3f6ef;color:#065f46;border:1px solid #b7e4d6;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:8px}
 .hero h1{font-size:26px;line-height:1.22;font-weight:800;margin-bottom:6px}
 .hero .mock{width:min(76%,38vh);max-width:340px;margin:2px auto 2px}
 @media (max-height:700px){.hero h1{font-size:22px;line-height:1.2}.hero .mock{width:min(70%,33vh)}.hero p.sub{font-size:14.5px;margin-bottom:10px}.hero .btn{padding:14px 22px}}
@@ -68,7 +68,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 /* 3. benefícios */
 .cards{display:grid;gap:12px}
 .card{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
-.card .bx{flex:none;width:42px;height:42px;border-radius:12px;background:#fff7cc;color:#6b5600;display:flex;align-items:center;justify-content:center}
+.card .bx{flex:none;width:42px;height:42px;border-radius:12px;background:#e3f6ef;color:#047857;display:flex;align-items:center;justify-content:center}
 .card h3{font-size:16px;line-height:1.3;margin-bottom:2px}
 .card p{font-size:14.5px;color:var(--muted)}
 
@@ -87,9 +87,9 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .rec p{font-size:14px;color:var(--muted)}
 
 /* 7. bônus */
-.bonus{background:#1c1c1c;border:1px solid #2c2c2c;border-radius:20px;padding:22px 20px;margin-bottom:16px}
-.bonus .tagb{display:inline-block;background:var(--y);color:var(--ink);font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;padding:4px 12px;border-radius:999px;margin-bottom:12px}
-.bonus .icb{width:52px;height:52px;border-radius:14px;background:#2a2a2a;color:var(--y);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.bonus{background:#173a4a;border:1px solid #24506a;border-radius:20px;padding:22px 20px;margin-bottom:16px}
+.bonus .tagb{display:inline-block;background:var(--y);color:#fff;font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.bonus .icb{width:52px;height:52px;border-radius:14px;background:#1d4252;color:var(--mint);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
 .bonus h3{font-size:19px;line-height:1.25;margin-bottom:6px}
 .bonus p{color:#a8a8a8;font-size:14.5px;margin-bottom:14px}
 .bimgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
@@ -102,7 +102,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .comp{display:grid;gap:12px}
 .cbox{border-radius:18px;padding:18px}
 .cbox.caro{background:#fff;border:1px solid var(--line)}
-.cbox.nosso{background:#fffbe0;border:2px solid var(--y);box-shadow:0 10px 30px rgba(201,168,0,.18)}
+.cbox.nosso{background:#ecfdf5;border:2px solid var(--y);box-shadow:0 10px 30px rgba(5,150,105,.18)}
 .cbox h3{font-size:16px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .cbox h3 .pr{white-space:nowrap}
 .cbox.caro .pr{color:#999;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
@@ -111,11 +111,11 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .cbox li svg{margin-top:3px}
 
 /* 8. planos */
-.valor{background:#fff;border:3px solid var(--y);border-radius:24px;padding:22px 20px 24px;box-shadow:0 18px 40px rgba(201,168,0,.2);text-align:center;position:relative}
-.valor .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--dark);color:var(--y);font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;padding:6px 16px;border-radius:999px;white-space:nowrap}
+.valor{background:#fff;border:3px solid var(--y);border-radius:24px;padding:22px 20px 24px;box-shadow:0 18px 40px rgba(5,150,105,.2);text-align:center;position:relative}
+.valor .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;padding:6px 16px;border-radius:999px;white-space:nowrap}
 .valor h3{font-size:20px;margin:8px 0 10px}
 .valor .mockp{width:84%;margin:0 auto 12px}
-.fmt{display:inline-flex;align-items:center;gap:6px;background:#eef4ff;color:#1d4ed8;border:1px solid #cfdcfb;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.fmt{display:inline-flex;align-items:center;gap:6px;background:#e3f6ef;color:#047857;border:1px solid #b7e4d6;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px;margin-bottom:12px}
 .de{color:var(--muted);font-size:15px}
 .de s{color:#999}
 .preco{font-family:Poppins,sans-serif;font-weight:900;color:var(--ink);font-size:56px;line-height:1.05;letter-spacing:-.02em;margin:2px 0}
@@ -147,7 +147,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 /* entrega */
 .passos{display:grid;gap:12px}
 .passo{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
-.passo .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--y);color:var(--ink);font-family:Poppins,sans-serif;font-weight:900;display:flex;align-items:center;justify-content:center}
+.passo .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--y);color:#fff;font-family:Poppins,sans-serif;font-weight:900;display:flex;align-items:center;justify-content:center}
 .passo h3{font-size:16px;margin-bottom:2px}
 .passo p{font-size:14.5px;color:var(--muted)}
 
@@ -155,7 +155,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 details{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:#fff}
 summary{cursor:pointer;font-weight:700;color:var(--ink);padding:16px 46px 16px 16px;list-style:none;position:relative;font-size:15.5px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";position:absolute;right:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--y);color:var(--ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}
+summary:after{content:"+";position:absolute;right:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--y);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}
 details[open] summary:after{content:"–"}
 details p{padding:0 16px 16px;color:var(--txt);font-size:15px}
 
@@ -166,7 +166,7 @@ details p{padding:0 16px 16px;color:var(--txt);font-size:15px}
 .checks li svg{margin-top:3px}
 
 /* 10. rodapé */
-footer{background:#0a0a0a;color:#8f8f8f;text-align:center;font-size:12.5px;padding:34px 0 40px;line-height:1.6}
+footer{background:#0b222d;color:#9fb3bd;text-align:center;font-size:12.5px;padding:34px 0 40px;line-height:1.6}
 footer .bf{font-family:Poppins,sans-serif;color:#fff;font-weight:800;font-size:16px;margin-bottom:8px}
 footer nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:12px 0}
 footer a{color:#e5e5e5}
@@ -185,7 +185,7 @@ footer p{margin-top:8px}
     <img class="mock" src="img/mockup.webp" width="660" height="660" alt="Guia Fácil da Sala Vermelha: capa e páginas do guia visual" fetchpriority="high">
     <p class="sub">Uma ficha visual por medicamento: para que serve, preparo, como administrar e cuidados de enfermagem.</p>
     <a class="btn" href="#planos">Quero meu guia agora</a>
-    <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura · 30 dias de garantia</p>
+    <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura · 30 dias de garantia</p>
   </div>
 </header>
 
@@ -310,10 +310,10 @@ footer p{margin-top:8px}
       </div>
       <div class="cbox nosso"><h3>Guia Fácil da Sala Vermelha <span class="pr">R$24,90</span></h3>
         <ul>
-          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Acesso na hora, no celular</li>
-          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Só os medicamentos da sala vermelha</li>
-          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Uma ficha visual por medicamento, achada em segundos</li>
-          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Quase 70% mais barato, com 3 bônus</li>
+          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Acesso na hora, no celular</li>
+          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Só os medicamentos da sala vermelha</li>
+          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Uma ficha visual por medicamento, achada em segundos</li>
+          <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Quase 70% mais barato, com 3 bônus</li>
         </ul>
       </div>
     </div>
@@ -339,14 +339,14 @@ footer p{margin-top:8px}
       <div class="resumo">
         <div class="rt">Resumo da compra</div>
         <ul>
-          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Guia Fácil da Sala Vermelha (35 fichas e 5 mapas)</span><s>R$37,00</s></li>
-          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #1: Checklist do carrinho de emergência</span><s>R$10,00</s></li>
-          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #2: Tabela princípio ativo × nome comercial</span><s>R$10,00</s></li>
-          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #3: Guia visual de cálculo de gotejamento</span><s>R$10,00</s></li>
+          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Guia Fácil da Sala Vermelha (35 fichas e 5 mapas)</span><s>R$37,00</s></li>
+          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #1: Checklist do carrinho de emergência</span><s>R$10,00</s></li>
+          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #2: Tabela princípio ativo × nome comercial</span><s>R$10,00</s></li>
+          <li><span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Bônus #3: Guia visual de cálculo de gotejamento</span><s>R$10,00</s></li>
         </ul>
       </div>
       <a class="btn" href="https://checkout.applyfy.com.br/checkout/cmxb6w5x00avt01pyek5prlo5?offer=056U43L">Quero o plano completo</a>
-      <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura. Acesso imediato no seu e-mail.</p>
+      <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura. Acesso imediato no seu e-mail.</p>
     </div>
 
     <div class="basico">
@@ -412,10 +412,10 @@ footer p{margin-top:8px}
     <h2>Garanta seu guia agora pelo menor valor</h2>
     <p class="lead">Chegue no próximo plantão sabendo onde olhar.</p>
     <ul class="checks">
-      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffdc00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>35 fichas visuais e 5 mapas por situação</li>
-      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffdc00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>3 bônus inclusos no plano completo</li>
-      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffdc00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Acesso imediato no e-mail</li>
-      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffdc00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>30 dias de garantia incondicional</li>
+      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>35 fichas visuais e 5 mapas por situação</li>
+      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>3 bônus inclusos no plano completo</li>
+      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Acesso imediato no e-mail</li>
+      <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>30 dias de garantia incondicional</li>
     </ul>
     <a class="btn" href="#planos">Quero meu guia por R$24,90</a>
   </div>
