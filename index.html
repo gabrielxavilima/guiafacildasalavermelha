@@ -10,7 +10,7 @@
 <link rel="preload" as="image" href="img/mockup.webp">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--y:#059669;--y-d:#047857;--mint:#6ee7b7;--dark:#12303f;--ink:#0f2a38;--txt:#3d5361;--muted:#5f7380;--cream:#f3faf8;--line:#e1ebe8;--red:#d62839;--teal:#11545e;--green:#059669}
+:root{--y:#047857;--y-d:#065f46;--mint:#6ee7b7;--dark:#12303f;--ink:#0f2a38;--txt:#3d5361;--muted:#5f7380;--cream:#f3faf8;--line:#e1ebe8;--red:#d62839;--teal:#11545e;--green:#059669}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:#fff;line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
@@ -27,7 +27,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .lead{text-align:center;color:var(--muted);margin-bottom:28px}
 .dark .lead{color:#a8a8a8}
 .mark{background:#fde8ea;color:var(--red);padding:0 4px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.btn{display:block;width:100%;text-align:center;background:var(--y);color:#fff;text-decoration:none;font-family:Poppins,sans-serif;font-weight:900;font-size:17px;padding:16px 26px;border-radius:999px;box-shadow:0 4px 0 var(--y-d),0 6px 20px rgba(5,150,105,.35);transition:transform .1s}
+.btn{display:block;width:100%;text-align:center;background:var(--y);color:#fff;text-decoration:none;font-family:Poppins,sans-serif;font-weight:900;font-size:17px;padding:16px 26px;border-radius:999px;box-shadow:0 4px 0 var(--y-d),0 6px 20px rgba(4,120,87,.35);transition:transform .1s}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--y-d)}
 .safe{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
 .dark .safe{color:#9a9a9a}
@@ -50,10 +50,10 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .track{display:flex;transition:transform .6s ease}
 .slide{flex:0 0 100%;width:100%;display:flex;justify-content:center;align-items:center;padding:4px}
 .slide img{border-radius:12px;width:auto;max-width:100%;max-height:min(620px,72vh);box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.dots{display:flex;justify-content:center;gap:8px;margin-top:16px}
-.dots button{width:8px;height:8px;border-radius:50%;border:0;background:#444;cursor:pointer;padding:0;transition:width .3s}
-.dots button.on{background:var(--y);width:22px;border-radius:6px}
-.hint{text-align:center;font-size:13px;color:#8a8a8a;margin-top:10px}
+.dots{display:flex;justify-content:center;gap:0;margin-top:16px}
+.dots button{width:24px;height:24px;border-radius:50%;border:8px solid transparent;background:#4d6b7a;background-clip:content-box;cursor:pointer;padding:0;transition:width .3s}
+.dots button.on{background:var(--y);background-clip:content-box;width:38px;border-radius:12px}
+.hint{text-align:center;font-size:13px;color:#a9bcc6;margin-top:10px}
 .after{margin-top:28px}
 
 /* organização do guia */
@@ -95,7 +95,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .bimgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
 .bimgs img{border-radius:10px;width:100%;box-shadow:0 6px 18px rgba(0,0,0,.45)}
 .bonus .val{display:flex;align-items:center;gap:10px;font-size:14px}
-.bonus .val s{color:#777}
+.bonus .val s{color:#a9bcc6}
 .gratis{background:#dcfce7;color:#15803d;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px}
 
 /* comparativo */
@@ -176,6 +176,7 @@ footer p{margin-top:8px}
 <body>
 
 <div class="topbar">Oferta especial com bônus válida <b>somente hoje</b></div>
+<main>
 
 <!-- 1. VENDA IMEDIATA -->
 <header class="hero">
@@ -422,6 +423,7 @@ footer p{margin-top:8px}
 </section>
 
 <!-- 10. RODAPÉ -->
+</main>
 <footer>
   <div class="wrap">
     <div class="bf">Guia Fácil da Sala Vermelha</div>
