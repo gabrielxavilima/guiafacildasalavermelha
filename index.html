@@ -36,6 +36,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 /* topbar */
 .topbar{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 12px}
 .topbar b{color:#fff;text-decoration:underline;text-underline-offset:3px}
+a.topbar{display:block;text-decoration:none}
 
 /* 1. hero */
 .hero{padding:12px 0 34px;text-align:center;background:var(--cream)}
@@ -43,7 +44,10 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .hero h1{font-size:26px;line-height:1.22;font-weight:800;margin-bottom:6px}
 .hero .mock{width:min(76%,38vh);max-width:340px;margin:2px auto 2px}
 @media (max-height:700px){.hero h1{font-size:22px;line-height:1.2}.hero .mock{width:min(70%,33vh)}.hero p.sub{font-size:14.5px;margin-bottom:10px}.hero .btn{padding:14px 22px}}
-.hero p.sub{color:var(--txt);font-size:15.5px;line-height:1.45;margin-bottom:14px}
+.hero p.sub{color:var(--txt);font-size:15.5px;line-height:1.45;margin-bottom:8px}
+.hprice{font-size:15px;color:var(--ink);font-weight:700;margin-bottom:12px}
+.hprice s{color:#55697a;font-weight:500}
+.hprice b{font-family:Poppins,sans-serif;font-weight:900;color:var(--y);font-size:20px}
 
 /* 2. por dentro */
 .carousel{position:relative;overflow:hidden;touch-action:pan-y;border-radius:18px}
@@ -55,6 +59,12 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .dots button.on{background:var(--y);background-clip:content-box;width:38px;border-radius:12px}
 .hint{text-align:center;font-size:13px;color:#a9bcc6;margin-top:10px}
 .after{margin-top:28px}
+.mini{background:#fff;border-radius:20px;padding:18px 18px 16px;text-align:center;color:var(--txt)}
+.mini .mt{font-family:Poppins,sans-serif;font-weight:800;color:var(--ink);font-size:16px;line-height:1.3;margin-bottom:4px}
+.mini .de{margin-top:6px}
+.mini .preco{font-size:42px}
+.mini .unico{margin-bottom:14px}
+.mini .outro{display:inline-block;margin-top:12px;font-size:13.5px;color:var(--muted)}
 
 /* organização do guia */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -111,7 +121,7 @@ h2{font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin-botto
 .cbox li svg{margin-top:3px}
 
 /* 8. planos */
-.valor{background:#fff;border:3px solid var(--y);border-radius:24px;padding:22px 20px 24px;box-shadow:0 18px 40px rgba(5,150,105,.2);text-align:center;position:relative}
+.valor{cursor:pointer;background:#fff;border:3px solid var(--y);border-radius:24px;padding:22px 20px 24px;box-shadow:0 18px 40px rgba(5,150,105,.2);text-align:center;position:relative}
 .valor .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-family:Poppins,sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;padding:6px 16px;border-radius:999px;white-space:nowrap}
 .valor h3{font-size:20px;margin:8px 0 10px}
 .valor .mockp{width:84%;margin:0 auto 12px}
@@ -190,7 +200,7 @@ footer p{margin-top:8px}
 </head>
 <body>
 
-<div class="topbar">Oferta especial com bônus válida <b>somente hoje</b></div>
+<a class="topbar" href="#planos">Oferta especial com bônus válida <b>somente hoje</b></a>
 <main>
 
 <!-- 1. VENDA IMEDIATA -->
@@ -200,6 +210,7 @@ footer p{margin-top:8px}
     <h1>Consulte qualquer medicamento da sala vermelha <span class="mark">em segundos</span>, direto no celular</h1>
     <img class="mock" src="img/mockup.webp" width="660" height="660" alt="Guia Fácil da Sala Vermelha: capa e páginas do guia visual" fetchpriority="high">
     <p class="sub">Uma ficha visual por medicamento: para que serve, preparo, como administrar e cuidados de enfermagem.</p>
+    <p class="hprice">De <s>R$67,00</s> por apenas <b>R$24,90</b> · acesso na hora</p>
     <a class="btn" href="#planos">Quero meu guia agora</a>
     <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura · 30 dias de garantia</p>
   </div>
@@ -224,7 +235,15 @@ footer p{margin-top:8px}
     </div>
     <div class="dots" id="dots"></div>
     <p class="hint">Segure com o dedo para pausar</p>
-    <div class="after"><a class="btn" href="#planos">Quero meu guia agora</a></div>
+    <div class="after mini">
+      <div class="mt">Guia completo + 3 bônus</div>
+      <div class="de">De <s>R$67,00</s> por apenas</div>
+      <div class="preco"><small>R$</small>24,90</div>
+      <div class="unico">Pagamento único · Acesso imediato no e-mail</div>
+      <a class="btn" href="https://checkout.applyfy.com.br/checkout/cmxb6w5x00avt01pyek5prlo5?offer=056U43L">Quero o plano completo</a>
+      <p class="safe"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura · 30 dias de garantia</p>
+      <a class="outro" href="#planos">Ver os dois planos</a>
+    </div>
   </div>
 </section>
 
@@ -468,6 +487,11 @@ footer p{margin-top:8px}
   car.addEventListener('mouseenter',function(){held=true;});
   car.addEventListener('mouseleave',function(){held=false;});
   go(0);start();
+})();
+(function(){
+  var card=document.querySelector('.valor'),btn=card&&card.querySelector('a.btn');
+  if(!card||!btn)return;
+  card.addEventListener('click',function(e){if(e.target.closest('a'))return;btn.click();});
 })();
 </script>
 </body>
